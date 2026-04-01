@@ -18,6 +18,8 @@ function App() {
         {id: 1, title: 'Первый элемент', text: 'Описание', price: 120},
         {id: 2, title: 'Второй элемент', text: 'Описание', price: 240},
         {id: 3, title: 'Третий элемент', text: 'Описание', price: 360},
+        {id: 4, title: 'Четвертый элемент', text: 'Описание', price: 480},
+        {id: 5, title: 'Пятый элемент', text: 'Описание', price: 600},
     ])
 
   return (
